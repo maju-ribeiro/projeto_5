@@ -1,0 +1,31 @@
+.header-top{
+    background-image: url("../img/figura1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 50vh;
+}
+
+.header-top2{
+    background-color: #00000067;
+    height: 50vh;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.sec-02, footer{
+    background-color: #00000067;
+    color: #fff;
+}
+
+.sec-02 i{
+    font-size: 3em;
+}
+
+.footer {
+    background-color: #00000067;
+    color: #fff;
+}
